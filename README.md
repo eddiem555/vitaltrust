@@ -1,6 +1,6 @@
 # VitalTrust
 
-**Version:** 3.2.112 · **Release date:** 2026-08-14
+**Version:** 3.2.119 · **Release date:** 2026-12-17
 
 VitalTrust is a **mock Electronic Health Record (EHR) portal** built for security architecture labs and Cisco portfolio demonstrations. It looks and behaves like a small healthcare application—patients, clinicians, appointments, billing, messaging, and an AI assistant—but it is **not** a real clinical system and must never be used to store or process actual PHI.
 
